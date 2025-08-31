@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxw3yj3qwhlg1"]
+
+[ext_resource type="Material" uid="uid://b1e33vswchpit" path="res://Scenes/Raymarching/raymarch_quad.tres" id="1_el0ir"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_bljus"]
+material = ExtResource("1_el0ir")
+flip_faces = true
+size = Vector2(2, 2)
+
+[node name="RaymarchQuad" type="MeshInstance3D"]
+mesh = SubResource("QuadMesh_bljus")

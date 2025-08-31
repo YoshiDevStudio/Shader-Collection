@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://b1e33vswchpit"]
+
+[ext_resource type="Shader" path="res://Scenes/Raymarching/raymarch_pp_quad.gdshader" id="1_fhk3h"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_fhk3h")
+shader_parameter/circlesCenter = PackedVector3Array(2, 0, 0, 0, 0, 2, -2, 0, 0, 0, 0, -2, 0, -6.13, 0)
+shader_parameter/circlesRadius = PackedFloat32Array(1, 1, 1, 1, 2)
+shader_parameter/cameraPos = Vector3(0, 0, 3)
+shader_parameter/cameraEulerAngles = Vector3(0, 0, 0)
+shader_parameter/lightPos = Vector3(2, -5, 3)
+shader_parameter/stepCount = 128
+shader_parameter/epsilon = 0.01
+shader_parameter/nearDst = 0.05
+shader_parameter/maxDst = 4000.0
+shader_parameter/normal_epsilon = 0.001
+shader_parameter/fov = 75.0
+shader_parameter/sdf_alpha = 1.0
+shader_parameter/blending_value = 1.0
+shader_parameter/power = 1.0

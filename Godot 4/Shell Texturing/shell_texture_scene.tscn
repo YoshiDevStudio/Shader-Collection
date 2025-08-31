@@ -1,0 +1,29 @@
+[gd_scene load_steps=6 format=3 uid="uid://dg5bnlgtlj4ty"]
+
+[ext_resource type="Script" path="res://Scenes/Shell Texturing/ShellTextureHandler.gd" id="1_risxe"]
+[ext_resource type="Shader" path="res://Scenes/Shell Texturing/ShellTexture.gdshader" id="1_ronsh"]
+[ext_resource type="PackedScene" uid="uid://ckocirmu8g08a" path="res://Scenes/Shell Texturing/shell.tscn" id="2_xtkot"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hurm1"]
+render_priority = 0
+shader = ExtResource("1_ronsh")
+shader_parameter/shellColor = null
+shader_parameter/density = 200.0
+shader_parameter/colorAttenuation = 0.5
+shader_parameter/thickness = 2.0
+shader_parameter/curvature = null
+shader_parameter/displacementStrength = null
+shader_parameter/shellDirection = null
+shader_parameter/noiseBias = 0.1
+shader_parameter/planeHeight = 0.0
+shader_parameter/shellCount = null
+shader_parameter/shellIndex = null
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_dg68y"]
+
+[node name="ShellTextureScene" type="Node3D"]
+process_mode = 3
+script = ExtResource("1_risxe")
+shellShader = SubResource("ShaderMaterial_hurm1")
+shellScene = ExtResource("2_xtkot")
+shellMesh = SubResource("PlaneMesh_dg68y")
